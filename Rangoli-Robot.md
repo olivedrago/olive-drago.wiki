@@ -27,7 +27,7 @@ Rangoli is a Hindu folk art, generally created on a floor on special festive occ
 | SL.NO | OBSERVATIONS FROM SURVEYS | REQUIREMENTS |
 |-------|---------------------------|--------------|
 | 1. | BASIC FUNCTION| DRAW DESIGN USING RANGOLI |
-| 2. | COST | NOT MORE THAN RS 1000/-|
+| 2. | COST | NOT MORE THAN RS 2000/-|
 | 3. | WEIGHT | LESS THAN OR EQUAL TO 1.5 KGS |
 | 4. | DIMENSIONS | 2FTX2FTX2FT | 
 | 5. | TYPE OF DESIGN | DOTTED , FREE HAND |
